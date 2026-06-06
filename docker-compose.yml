@@ -1,0 +1,15 @@
+# Container Sqlite
+services:
+  sqlite:
+    image: nouchka/sqlite3
+    container_name: sqlite
+    volumes:
+      - sqlite-data:/data
+    ports:
+      - "8080:8080"
+    environment:
+      - SQLITE_DATABASE=/data/ecommerce.db
+      - SQLITE_USER=admin
+      - SQLITE_PASSWORD=admin
+volumes:
+  sqlite-data:
