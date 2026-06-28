@@ -1,8 +1,7 @@
-
+from dataclasses import dataclass
 
 @dataclass
 class ProfileReport:
-
     dataset_name: str
     rows: int
     columns: int
